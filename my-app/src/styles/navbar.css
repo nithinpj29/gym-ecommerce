@@ -1,0 +1,148 @@
+/* src/styles/navbar.css */
+
+.navbar {
+  width: 100%;
+ background: linear-gradient(135deg, #2563eb, #f3540b25);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.navbar-top {
+  width: 95%;
+  margin: auto;
+  min-height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: bold;
+   
+  color: yellow;
+}
+
+.search-box {
+  width: 45%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #4a8ef5;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  background-color: aliceblue;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+ 
+}
+
+.nav-icon {
+  position: relative;
+  cursor: pointer;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-icon span {
+  font-size: 14px;
+}
+
+.navbar-menu {
+  width: 95%;
+  margin: auto;
+  min-height: 60px;
+ 
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  overflow-x: auto;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+   color: white;
+  font-weight: 500;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.navbar-menu a:hover {
+  color: yellow;
+}
+/* Container for the user profile section */
+.profile-section {
+  position: relative;
+  display: inline-block;
+}
+
+/* The button styling */
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 5px;
+}
+
+/* The dropdown menu container */
+.dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 100%; /* Positions it directly below the button */
+  background-color: white;
+  min-width: 150px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  padding: 8px 0;
+  z-index: 1000; /* Ensures it stays on top of other elements */
+}
+
+/* Dropdown menu items */
+.dropdown-item {
+  display: block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: #333;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background-color: #f1f1f1;
+}
+
+@media (max-width: 992px) {
+
+  .navbar-top {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .navbar-menu {
+    padding-bottom: 15px;
+  }
+}

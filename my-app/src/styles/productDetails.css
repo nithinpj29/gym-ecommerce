@@ -1,0 +1,232 @@
+.product-page {
+  background: #f7f9fb;
+  padding: 40px 0;
+  font-family: Arial;
+}
+
+.container {
+  width: 50%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.product-image img {
+  width: 60%;
+  border-radius: 10px;
+}
+
+.product-info h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.category {
+  color: #0052ff;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.rating {
+  margin: 10px 0;
+  color: #555;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.option-group {
+  margin-top: 20px;
+}
+
+.options {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.options button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.options .active {
+  border: 2px solid #0052ff;
+  color: #0052ff;
+}
+
+.add-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 15px;
+  background: #0052ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.buy-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #0052ff;
+  background: white;
+  color: #0052ff;
+  cursor: pointer;
+}
+
+.extra-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.extra-section div {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+
+/*tham  
+.thumbnail-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbnail-container img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 6px;
+}*/
+/* vertical thumbnails */
+.thumbnail-container {
+  display: flex;
+  flex-direction: column;   /* 👈 vertical */
+  gap: 10px;
+}
+
+.thumbnail-container img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 6px;
+}
+
+
+.thumbnail-container img:hover {
+  border-color: #0052ff;
+}
+
+.active-thumb {
+  border: 2px solid #0052ff;
+}
+
+
+/* realated*/
+.related-section {
+  margin-top: 50px;
+}
+
+.related-section h2 {
+  margin-bottom: 20px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.related-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.related-card:hover {
+  transform: translateY(-5px);
+}
+
+.related-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.related-card h4 {
+  margin-top: 10px;
+}
+
+.related-card p {
+  color: #0052ff;
+  font-weight: bold;
+}
+
+
+/**updated*/
+
+.product-left {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+/* vertical thumbnails */
+.thumbnail-container {
+  display: flex;
+  flex-direction: column;   /* 👈 vertical */
+  gap: 10px;
+}
+
+.thumbnail-container img {
+  width: 60px;
+  height: 60px;
+}
+
+/* main image */
+.product-image img {
+  width: 300px;
+}
+
+/*whislist and cart icon*/
+.card-img {
+  position: relative;
+}
+
+.card-icons {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.card-icons button {
+  background: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
